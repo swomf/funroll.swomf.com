@@ -93,7 +93,7 @@ I love Gentoo!
   </tr>
   <tr>
     <td><a href="/conf/math">math ⇒</a></td>
-    <td>I explain TeXLive LaTeX flags, then fix R compilation by disabling LTO.</td>
+    <td>I explain TeXLive LaTeX flags, fix R compilation by disabling LTO, then set up a keyring for Overleaf git tokens.</td>
   </tr>
   <tr>
     <td><a href="/conf/music">music ⇒</a></td>

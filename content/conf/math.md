@@ -5,6 +5,7 @@ I set up
 1. LaTeX, and explain its flags (detailed-ish)
 2. R with disabled LTO, mentioning nix-shell (short)
 3. Octave (uninteresting)
+4. Overleaf git keyring (uninteresting)
 
 ## 1. latex
 
@@ -142,4 +143,10 @@ open-source equivalent to MATLAB.
 
 ```bash path=/etc/portage/package.use/math
 sci-mathematics/octave gnuplot imagemagick
+```
+
+## 4. Overleaf git keyring
+
+```bash path=/etc/portage/package.use/git
+dev-vcs/git keyring
 ```
