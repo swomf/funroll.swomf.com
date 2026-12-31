@@ -35,8 +35,10 @@ Read about EasyEffects on the [ArchWiki ⇗](https://wiki.archlinux.org/title/Pi
 # idk what these are, but there are so few so i add them all.
 # ...except doc cuz that brings in webkit-gtk (why?)
 media-sound/easyeffects calf mda-lv2 zamaudio -doc
-# pulled in as dep for above
+# deps
 media-plugins/calf lv2
+dev-libs/libportal qt6
+dev-qt/qtmultimedia qml
 ```
 
 EasyEffects depends on lsp-plugins, which installs a bunch of BS into my
