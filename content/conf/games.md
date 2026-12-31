@@ -53,6 +53,7 @@ media-libs/freetype               abi_x86_32
 media-libs/glu                    abi_x86_32
 media-libs/harfbuzz               abi_x86_32
 media-libs/lcms                   abi_x86_32
+media-libs/libdisplay-info        abi_x86_32
 media-libs/libepoxy               abi_x86_32
 media-libs/libglvnd               abi_x86_32
 media-libs/libjpeg-turbo          abi_x86_32
